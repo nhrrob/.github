@@ -10,6 +10,12 @@ Closes #
 
 <!-- Commands you ran, and where you tried it: a browser, a running site, the tests. -->
 
+## Props
+
+<!-- Who to thank in the changelog: your GitHub username, and anyone who reported, tested or helped with this. Start each name with @. -->
+
+Props @
+
 ## AI assistance
 
 <!-- Tick one. If AI was used, name the tool and the exact model and version. -->
