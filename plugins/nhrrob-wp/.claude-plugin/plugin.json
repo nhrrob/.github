@@ -1,0 +1,9 @@
+{
+  "name": "nhrrob-wp",
+  "version": "1.0.0",
+  "description": "Release and maintenance workflows shared by every nhrrob-* WordPress plugin",
+  "author": {
+    "name": "Nazmul Hasan Robin",
+    "url": "https://github.com/nhrrob"
+  }
+}

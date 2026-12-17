@@ -1,0 +1,19 @@
+{
+  "name": "nhrrob",
+  "owner": {
+    "name": "Nazmul Hasan Robin"
+  },
+  "metadata": {
+    "description": "Shared Claude Code skills for the nhrrob WordPress plugins",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "nhrrob-wp",
+      "source": "./plugins/nhrrob-wp",
+      "description": "Release and maintenance workflows shared by every nhrrob-* WordPress plugin",
+      "category": "engineering",
+      "tags": ["wordpress", "plugin", "release"]
+    }
+  ]
+}
