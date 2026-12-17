@@ -19,6 +19,18 @@ device. Its one plugin, `nhrrob-wp`, holds:
   request, the tag that deploys to WordPress.org, the branch sync and closing
   the `merged-to-dev` issues. A plugin adds its own checks in a "Release gate"
   section of its `CLAUDE.md`.
+- `review-pr`: how an outside pull request is reviewed: is it wanted, an own
+  minimal version for a large change, tests on the dev site, a thank-you, then
+  approve or request changes (Robin merges). A plugin names its branch,
+  blockers and commands in a "Reviews" section of its `CLAUDE.md`.
+- `wp-review`: a code review of any WordPress plugin: Plugin Check, PHPCS and
+  tests, then security, performance, correctness and WordPress.org readiness.
+- `wporg-ready`: whether a plugin is ready for WordPress.org, and with
+  `--fix` the work to get it there: the public and private split, prefixes,
+  code rules, Plugin Check, the readme, listing assets, the deploy workflows
+  and the submission.
+
+`wp-review` and `wporg-ready` work on any WordPress plugin, not only these.
 
 A plugin repository turns it on in its `.claude/settings.json`:
 

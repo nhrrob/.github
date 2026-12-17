@@ -11,9 +11,15 @@
     {
       "name": "nhrrob-wp",
       "source": "./plugins/nhrrob-wp",
-      "description": "Release and maintenance workflows shared by every nhrrob-* WordPress plugin",
+      "description": "Release, review and WordPress.org workflows shared by every nhrrob-* WordPress plugin",
       "category": "engineering",
-      "tags": ["wordpress", "plugin", "release"]
+      "tags": [
+        "wordpress",
+        "plugin",
+        "release",
+        "code-review",
+        "wordpress-org"
+      ]
     }
   ]
 }
