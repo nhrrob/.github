@@ -74,7 +74,7 @@ Work from the plugin's own folder. Read its `CLAUDE.md`, `readme.txt`, main file
 - [ ] `.wordpress-org/`: `icon-128x128.png`, `icon-256x256.png`, `banner-772x250.png`, `banner-1544x500.png`, and screenshots of the real screens, one in dark mode.
 - [ ] Their sources are in `docs/wporg/` (`icon.html`, `banner.html`, `render.mjs` with Playwright) so they can be made again after a design change. Copy the setup from Post Insights.
 - [ ] `.wordpress-org/blueprints/blueprint.json` for the Playground preview: log in, install the plugin by its slug, land on its screen (copy from Post Insights). It works only once the plugin is listed.
-- [ ] Screenshots taken from a local site with sample data, never from production with real data.
+- [ ] Screenshots taken from a clean local site with sample data, never from production with real data, and **with no Pro add-on active**: a free plugin's listing shows only what the free plugin has. The capture script checks the active plugins first and stops when it finds a Pro one (Issue Reporter's `docs/wporg/capture.mjs` is the example).
 - [ ] Every screenshot is the same size, 2560×1440: the real screen in a browser frame on the banner's background, with a short headline and one line under it saying what the owner can do there. Taken at 2x so the text stays sharp, and framed by a script in `docs/wporg/`, so they can be made again.
 
 ## 7. Release and deploy
