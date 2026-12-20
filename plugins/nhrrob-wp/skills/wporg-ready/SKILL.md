@@ -65,7 +65,7 @@ Work from the plugin's own folder. Read its `CLAUDE.md`, `readme.txt`, main file
 - [ ] Header: `Contributors: nhrrob`, at most 5 `Tags`, `Requires at least`, `Tested up to` = the current WordPress major, `Requires PHP`, `Stable tag` = Version, `License`.
 - [ ] Short description of 150 characters or less.
 - [ ] Description says only what's built today: no Pro features, no promises.
-- [ ] Installation, FAQ (including where the source is), Screenshots (one caption per `.wordpress-org/screenshot-N.png`, in order), External services, Changelog with the current version.
+- [ ] Installation, FAQ (including where the source is), Screenshots (one caption per `.wordpress-org/screenshot-N.png`, in order), External services, Changelog with the current version in the format of the `changelog` skill.
 - [ ] A blank line after every `== Section ==` heading (the WordPress.org review asked for it). This prints nothing when all have one: `awk '/^== /{h=NR; getline; sub(/\r/, ""); if (NF) print "no blank line after line " h}' readme.txt`
 - [ ] Passes https://wordpress.org/plugins/developers/readme-validator/ (paste it in, or ask the user to).
 
@@ -74,7 +74,8 @@ Work from the plugin's own folder. Read its `CLAUDE.md`, `readme.txt`, main file
 - [ ] `.wordpress-org/`: `icon-128x128.png`, `icon-256x256.png`, `banner-772x250.png`, `banner-1544x500.png`, and screenshots of the real screens, one in dark mode.
 - [ ] Their sources are in `docs/wporg/` (`icon.html`, `banner.html`, `render.mjs` with Playwright) so they can be made again after a design change. Copy the setup from Post Insights.
 - [ ] `.wordpress-org/blueprints/blueprint.json` for the Playground preview: log in, install the plugin by its slug, land on its screen (copy from Post Insights). It works only once the plugin is listed.
-- [ ] Screenshots taken from a local site with sample data, never from production with real data.
+- [ ] Screenshots taken from a clean local site with sample data, never from production with real data, and **with no Pro add-on active**: a free plugin's listing shows only what the free plugin has. The capture script checks the active plugins first and stops when it finds a Pro one (Issue Reporter's `docs/wporg/capture.mjs` is the example).
+- [ ] Every screenshot is the same size, 2560×1440: the real screen in a browser frame on the banner's background, with a short headline and one line under it saying what the owner can do there. Taken at 2x so the text stays sharp, and framed by a script in `docs/wporg/`, so they can be made again.
 
 ## 7. Release and deploy
 
