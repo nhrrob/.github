@@ -34,7 +34,7 @@ Run every item on the code you are about to tag, and fix what fails before going
 ## Step 2: Version and changelog, on `dev`
 
 1. Raise `Version:` in the plugin header, the version constant, and `version` in `package.json` (and in every `block.json` when the plugin has blocks). Raise `DB_VERSION` only when a stored shape changed, with its migration.
-2. In `readme.txt`: `Stable tag:`, `Tested up to:` (the newest WordPress), and a section under `== Changelog ==` in the format the file already uses. Write for site owners: what changes for them, not how.
+2. In `readme.txt`: `Stable tag:`, `Tested up to:` (the newest WordPress), and a section under `== Changelog ==`, written with the `changelog` skill: one labelled line per change, in a site owner's words.
 3. Props, one line per outside contributor, taken from the merged pull requests' **Props** sections: `* Props [Name](https://github.com/<login>) for …`. They gave their GitHub username there, so the link goes to GitHub.
 4. Commit (`Release X.Y.Z`), push `dev`.
 

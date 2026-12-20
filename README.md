@@ -19,6 +19,9 @@ device. Its one plugin, `nhrrob-wp`, holds:
   request, the tag that deploys to WordPress.org, the branch sync and closing
   the `merged-to-dev` issues. A plugin adds its own checks in a "Release gate"
   section of its `CLAUDE.md`.
+- `changelog`: the one changelog format for every plugin: a dated heading, one
+  labelled line per change (Added, Improved, Changed, Fixed, Removed,
+  Security), in a site owner's words.
 - `review-pr`: how an outside pull request is reviewed: is it wanted, an own
   minimal version for a large change, tests on the dev site, a thank-you, then
   approve or request changes (Robin merges). A plugin names its branch,
