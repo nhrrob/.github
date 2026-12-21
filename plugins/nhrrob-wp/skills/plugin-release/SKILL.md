@@ -30,6 +30,7 @@ Run every item on the code you are about to tag, and fix what fails before going
 4. An upgrade from the released version, on a site that has data, when the release changes stored data or `DB_VERSION`.
 5. The repo's own **Release gate** from its `CLAUDE.md`.
 6. Docs: the readme's description and FAQ, `CLAUDE.md`, the PRD and the screenshots still match what the plugin does.
+7. **Release screenshots.** While checking the release, save one image for each changelog line a site owner can see (a GIF or short video when it moves) in `~/Work Zone/release-shots/<slug>/<version>/`. The file name is the caption, in the changelog's words; a leading `1-`, `2-` sets the order. A release with nothing visible has none.
 
 ## Step 2: Version and changelog, on `dev`
 
@@ -65,6 +66,16 @@ Then edit the GitHub release (`gh release edit vX.Y.Z --notes-file notes.md`) to
 - **A haiku** (5, 7 and 5 syllables) about what the release changed, as WordPress ends its release posts.
 
 These go in the GitHub release only. The readme keeps the one-line Props, since every site downloads it.
+
+Last, attach the release screenshots (Step 1, item 7), after any edit above, since `--notes-file` replaces the notes:
+
+```bash
+bash "<this skill's base directory>/release-shots.sh" nhrrob/<slug> X.Y.Z
+```
+
+The script sits next to this file; the skill's base directory is given when it loads.
+
+It shrinks each image to at most 1600px, attaches it to the release as an asset (outside git, so no repository grows) with its caption, and adds one closed "Screenshots (N)" block of 400px previews under the changelog. The products site copies the images from there to the product's changelog page. Running it again replaces them.
 
 ## Step 5: Bring the branches up to `main`
 

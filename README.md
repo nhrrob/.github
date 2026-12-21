@@ -18,7 +18,8 @@ device. Its one plugin, `nhrrob-wp`, holds:
   prerelease check on the staging site) through the `dev` to `main` pull
   request, the tag that deploys to WordPress.org, the branch sync and closing
   the `merged-to-dev` issues. A plugin adds its own checks in a "Release gate"
-  section of its `CLAUDE.md`.
+  section of its `CLAUDE.md`. Its `release-shots.sh` attaches the release's
+  screenshots to the GitHub release, folded under the changelog.
 - `changelog`: the one changelog format for every plugin: a dated heading, one
   labelled line per change (Added, Improved, Changed, Fixed, Removed,
   Security), in a site owner's words.
